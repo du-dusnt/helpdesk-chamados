@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f2f5f9; color: #222; }
+header { background: #1f4e79; color: #fff; padding: 24px 32px; }
+header h1 { margin: 0 0 4px; }
+header p { margin: 0; opacity: 0.85; }
+main { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; max-width: 1100px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 8px; padding: 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); }
+.card h2 { margin-top: 0; color: #1f4e79; }
+form { display: grid; gap: 12px; }
+label { display: grid; gap: 4px; font-weight: bold; font-size: 14px; }
+input, textarea, select { padding: 8px; font-size: 15px; border: 1px solid #bbb; border-radius: 4px; font-family: inherit; }
+button { padding: 10px; font-size: 15px; background: #1f4e79; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+button:hover { background: #163a5a; }
+.chamado { border: 1px solid #ddd; border-left: 6px solid #888; border-radius: 6px; padding: 12px; margin-bottom: 12px; }
+.chamado.alta { border-left-color: #c0392b; }
+.chamado.media { border-left-color: #f1c40f; }
+.chamado.baixa { border-left-color: #27ae60; }
+.chamado h3 { margin: 0 0 6px; }
+.chamado p { margin: 0 0 8px; color: #555; }
+.etiqueta { display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 12px; color: #fff; margin-right: 6px; }
+.etiqueta.alta { background: #c0392b; }
+.etiqueta.media { background: #d4a017; }
+.etiqueta.baixa { background: #27ae60; }
+.etiqueta.status { background: #1f4e79; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
