@@ -6,9 +6,14 @@ Sistema simples de chamados de suporte (helpdesk) em C#, feito para estudar dese
 
 Um usuário abre um chamado (ex.: "Computador nao liga"), e a equipe de suporte consulta a fila. O sistema registra automaticamente o número, o status **Aberto** e a data de abertura.
 
+## Tela
+
+![Tela do Helpdesk](docs/tela.png)
+
 ## Tecnologias
 
 - C# / .NET 10 (Minimal API)
+- HTML, CSS e JavaScript (tela web)
 - xUnit (testes automatizados)
 - Docker (build em duas etapas)
 - GitHub Actions (CI/CD)
