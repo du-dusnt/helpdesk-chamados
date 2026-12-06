@@ -1,0 +1,1 @@
+using Xunit; public class ChamadoTests { [Fact] public void ChamadoNovoComecaAberto() { var c = new Chamado(); Assert.Equal("Aberto", c.Status); } [Fact] public void PrioridadePadraoEMedia() { var c = new Chamado(); Assert.Equal("Media", c.Prioridade); } }
